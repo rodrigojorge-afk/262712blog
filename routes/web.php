@@ -8,7 +8,7 @@ Route::view('/', 'welcome')->name('home');
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
 
-    Route::livewire('posts', 'components.posts.⚡index')->name('posts.index');
+    Route::livewire('/posts', 'posts.index')->name('posts.index');
 });
 
 require __DIR__.'/settings.php';
